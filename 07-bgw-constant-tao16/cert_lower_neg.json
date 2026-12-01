@@ -1,0 +1,7 @@
+{
+  "what": "Negative control: same lower-end object, but the claim is 1.4e-16 above the frozen 70-digit bracket (V_lo = 2.15622548081671228). The checker must reject it.",
+  "R": 16000,
+  "mu_p": 122112,
+  "mu_q": 1000000,
+  "claim": "2.1562254808167123"
+}
