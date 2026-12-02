@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Run all seven standalone verifiers, one per folder, and print a PASS table.
+# Run all eight standalone verifiers, one per folder, and print a PASS table.
 #
 #   bash verify_all.sh
 #
-# Exit 0 iff all seven pass. Requires python3, plus gcc for folders 06 and 07.
+# Exit 0 iff all eight pass. Requires python3, plus gcc for folders 06 and 07.
 set -euo pipefail
 
 export PYTHONDONTWRITEBYTECODE=1
@@ -19,6 +19,7 @@ NAMES=(
   "05-schur-S8"
   "06-hales-jewett"
   "07-bgw-constant-tao16"
+  "08-mseq-degree-discrepancy"
 )
 
 TIMES=()
@@ -62,4 +63,4 @@ for d in "${NAMES[@]}"; do
 done
 printf '%-4s %-28s %10s\n' "--" "------" "-------"
 printf '%-4s %-28s %10s\n' "" "TOTAL" "$TOTAL"
-echo "result: 7/7 PASS"
+echo "result: 8/8 PASS"

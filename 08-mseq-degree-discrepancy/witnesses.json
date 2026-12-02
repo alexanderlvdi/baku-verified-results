@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "title": "An Empirical Square-Root Law for the Degree Discrepancy of Binary m-Sequences",
+    "author": "Joonas Paakkonen",
+    "arxiv": "2611.15635v1",
+    "date": "2026-11-11",
+    "note": "Exact degree discrepancy Delta(r) = (max_t S(t,r) - min_t S(t,r)) / (2M) under Algorithm 1 LFSR convention; d_k = Delta(r) / 2^(k/2)."
+  },
+  "positive": [
+    {
+      "id": "k13_exhaustive_max",
+      "k": 13,
+      "poly": "0x259f",
+      "poly_int": 9631,
+      "r": 4007,
+      "exact_num": 747562,
+      "exact_den": 8191,
+      "note": "Exhaustive maximum over all 630 primitive degree-13 polynomials and all r; d_13 = 1.008359... > 1."
+    },
+    {
+      "id": "k15_peak_0x8423",
+      "k": 15,
+      "poly": "0x8423",
+      "poly_int": 33827,
+      "r": 10736,
+      "exact_num": 6360139,
+      "exact_den": 32767,
+      "note": "Degree-15 primitive polynomial exceeding 2^7.5; d_15 = 1.072272... > 1."
+    },
+    {
+      "id": "k15_paper_poly_0x8003",
+      "k": 15,
+      "poly": "0x8003",
+      "poly_int": 32771,
+      "r": 2687,
+      "exact_num": 6154944,
+      "exact_den": 32767,
+      "note": "Paper's own degree-15 polynomial evaluated off its 28-point r-grid; d_15 = 1.037678... > 1."
+    }
+  ],
+  "negative_controls": [
+    {
+      "kind": "non_primitive",
+      "k": 13,
+      "poly": "0x25a1",
+      "r": 4007,
+      "reason": "non-primitive degree-13 polynomial (9633) must be rejected"
+    },
+    {
+      "kind": "wrong_value",
+      "k": 13,
+      "poly": "0x259f",
+      "r": 4007,
+      "claim_num": 747560,
+      "claim_den": 8191,
+      "reason": "perturbed exact numerator must be rejected"
+    }
+  ]
+}
